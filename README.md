@@ -1,9 +1,9 @@
 # BaltimoreEVChargers (Status: IN PROGRESS)
-Built a python project with assistance from Claude that projects areas in Baltimore MSA with highest demand for EV charging infrastructure.
+Built a Python project with assistance from Claude that projects areas in Baltimore MSA with highest demand based on demographic characteristics for EV charging infrastructure.
 
 _NOTE: CURRENT NOTEBOOK OUTPUT USES DATA FROM JULY 2026, CERTAIN FIGURES IN THIS README HAVE BEEN UPDATED TO REFLECT DATA FROM NOV 2026. (e.g. number of recommended sites) - Will re-export once complete._
 
-**Key Question:** Where should new DCFC (DC Fast Chargers) go in order to maximize both coverage and ROI in the Baltimore Metro Area. 
+**Key Question:** Where could new DCFC (DC Fast Chargers) go in order to maximize both coverage and return on investment (ROI) in the Baltimore Metro Area. 
 
 This project addresses this by estimating demand, then converting it into cash flows, which are then used to list the tracts where 10-year NPV is positive. 
 
