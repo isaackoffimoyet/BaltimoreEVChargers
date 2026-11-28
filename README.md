@@ -23,9 +23,9 @@ I analyzed existing stations using KDE maps and rejected complete spacial random
 
 Now that it's proven that chargers are clustered around specific locations, I ran two negative binomial regressions for Baltimore City and surrounding Suburban/Rural tracts. I made sure to account for any collinear datapoints like income and home value. 
 
-With these models I proved that, in Baltimore City, income, population density, median age, job density, and % single-family homes were the strongest predictors of charger locations. In the surrounding suburbs and rural areas income, vehicles per household, population density, median age, and job density were the strongest predictors. 
+With these models I inferred that, in Baltimore City, income, population density, median age, job density, and % single-family homes were the strongest predictors of charger locations. In the surrounding suburbs and rural areas income, vehicles per household, population density, median age, and job density were the strongest predictors. 
 
-Overall, job density proved to be the strongest positive signal across tracts and while population density was the strongest negative signal. The latter originally surprised me; however, upon further considerations made sense considering the fact that many EV drivers have access to chargers at home. 
+Overall, job density appear to be the strongest positive signal across tracts and while population density was the strongest negative signal. The latter originally surprised me; however, upon further considerations made sense considering the fact that many EV drivers have access to chargers at home. 
 
 **Step 3: Financial Model**
 
@@ -43,7 +43,7 @@ From here, I also filtered out tracts with existing stations and placed each new
 
 My model recommended a total of 22 sites in the region with NPV's ranging from $1.3 million to $7000. I checked all 22 sites individually and confirm that the highest NPV locations were in neighborhoods that it would make sense to have a EV charging station. 
 
-Step 5: Next Steps
+**Step 5: Next Steps**
 
 I am in the process of validating this data against comparable metropolitan areas like St. Louis and Richmond. 
 
