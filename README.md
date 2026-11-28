@@ -1,4 +1,4 @@
-# BaltimoreEVChargers
+# BaltimoreEVChargers (Status: IN PROGRESS)
 Built a python project with assistance from Claude that projects areas in Baltimore MSA with highest demand for EV charging infrastructure.
 
 **Key Question:** Where should new DCFC (DC Fast Chargers) go in order to maximize both coverage and ROI in the Baltimore Metro Area. 
