@@ -31,7 +31,7 @@ Overall, job density appear to be the strongest positive signal across tracts an
 
 From here, I constructed a 10-year DCF model with a 10% discount rate. This rate was determined by Claude. I estimated CapEx to be around $90000 per charger for a 4 charger DCFC station, which I reduced after considering Maryland's EVSE rebate (50%, capped at $5000 per charger). I also estimated OpEx after construction to be based on BGE's time-of-use rates, which I uploaded to Claude and had implement into my models.
 
-I projected revenue per station to be capped at physical capacity at each station (~40 minute sessions, 20 uptime hours a day) multiplied by the region's median AFDC price (~ $0.48/kWh). 
+I projected revenue per station to be capped at physical capacity at each station (40 minute sessions, 20 uptime hours a day) multiplied by the region's median AFDC price (~ $0.48/kWh). 
 
 For context, my original project investigated both L2 (Level 2) and DCFC sites. At this point, I determined that L2 chargers were highly unprofitable for this region, and thus were omitted in the remainder of this project. 
 
